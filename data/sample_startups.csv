@@ -1,0 +1,7 @@
+startup_id,name,country,funding_stage,technology_domain,status,owner,last_interaction_date
+ST-001,NovaGrid,Chile,Seed,Clean Energy,Active,Ana Soto,2026-08-15
+ST-002,LogiSense,Argentina,Series A,Supply Chain,Evaluation,Diego Ruiz,2026-06-02
+ST-003,AquaMetric,Peru,Pre-Seed,Water Technology,Active,Camila Perez,2026-08-21
+ST-004,UrbanLoop,Colombia,Series A,Circular Economy,Inactive,Martin Vega,2026-03-10
+ST-005,SafePlant,Chile,Seed,Industrial Safety,Evaluation,Ana Soto,2026-07-30
+
